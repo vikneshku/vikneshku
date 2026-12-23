@@ -8,7 +8,7 @@
 ```yaml
 vikneshku@github
 --------------------------------------------------
-OS:                    Windows 11 Home Single Language (26H2)
+OS:                    Windows 11 , linux
 Kernel:                M.Tech Dual Degree (Software Engineering)
 University:            VIT, Vellore
 IDE:                   VS Code, IntelliJ
