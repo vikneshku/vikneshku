@@ -20,8 +20,8 @@ Languages.Real:        English, Tamil
 Tools & DevOps:        Git, GitHub, Docker, Maven, Jenkins
 
 Contact ------------------------------------------
-GitHub:                [github.com/vikneshku](https://github.com/vikneshku)
-LinkedIn:              [linkedin.com/in/viknesh-kumar-s-b8798428a](https://linkedin.com/in/viknesh-kumar-s-b8798428a)
-LeetCode:              [leetcode.com/u/Viknesh_kumar1234](https://leetcode.com/u/Viknesh_kumar1234)
-HackerRank:            [hackerrank.com/profile/vikneshkumar_s21](https://hackerrank.com/profile/vikneshkumar_s21)
-YouTube:               [youtube.com/@situation_snaps](https://youtube.com/@situation_snaps)
+GitHub:                github.com/vikneshku
+LinkedIn:              linkedin.com/in/viknesh-kumar-s-b8798428a
+LeetCode:              leetcode.com/u/Viknesh_kumar1234
+HackerRank:            hackerrank.com/profile/vikneshkumar_s21
+YouTube:               youtube.com/@situation_snaps
